@@ -166,11 +166,11 @@ const matchData = {
           {
             name: "Christmas 7s", date: "Sat, Dec. 5, 2026", location: "Richmond, VA", venue: "", finish: "Champions",
             games: [
-              { stage: "Group stage", opponent: "St. Mary's", kickoff: "—", pitch: "", result: "Win", score: "41–5" },
-              { stage: "Group stage", opponent: "Christopher Newport University", kickoff: "—", pitch: "", result: "Win", score: "54–0" },
-              { stage: "Group stage", opponent: "VCU", kickoff: "—", pitch: "", result: "Win", score: "27–14" },
+              { stage: "Group stage", opponent: "St. Mary's", kickoff: "10:00 AM", pitch: "Field 6", result: "Win", score: "41–5" },
+              { stage: "Group stage", opponent: "Christopher Newport University", kickoff: "11:40 AM", pitch: "Field 6", result: "Win", score: "54–0" },
+              { stage: "Group stage", opponent: "VCU", kickoff: "1:00 PM", pitch: "Field 6", result: "Win", score: "27–14" },
               { stage: "Semifinal", opponent: "Georgetown B", kickoff: "—", pitch: "", result: "Win", score: "Forfeit" },
-              { stage: "Final", opponent: "VCU", kickoff: "—", pitch: "", result: "Win", score: "28–0" },
+              { stage: "Final", opponent: "VCU", kickoff: "3:40 PM", pitch: "Field 3", result: "Win", score: "28–0" },
             ],
           },
         ],

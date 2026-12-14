@@ -161,9 +161,18 @@ const matchData = {
         season: "2026–27 Season",
         title: "7s tournaments",
         summary:
-          "Seven-a-side tournament season. More tournaments will be added as they are confirmed.",
+          "Seven-a-side tournament season. Georgetown opened it by winning the Christmas 7s. More tournaments will be added as they are confirmed.",
         tournaments: [
-          { name: "Christmas 7s", date: "Sat, Dec. 5, 2026", location: "Richmond, VA", venue: "", finish: "", games: [] },
+          {
+            name: "Christmas 7s", date: "Sat, Dec. 5, 2026", location: "Richmond, VA", venue: "", finish: "Champions",
+            games: [
+              { stage: "Group stage", opponent: "St. Mary's", kickoff: "—", pitch: "", result: "Win", score: "41–5" },
+              { stage: "Group stage", opponent: "Christopher Newport University", kickoff: "—", pitch: "", result: "Win", score: "54–0" },
+              { stage: "Group stage", opponent: "VCU", kickoff: "—", pitch: "", result: "Win", score: "27–14" },
+              { stage: "Semifinal", opponent: "Georgetown B", kickoff: "—", pitch: "", result: "Win", score: "Forfeit" },
+              { stage: "Final", opponent: "VCU", kickoff: "—", pitch: "", result: "Win", score: "28–0" },
+            ],
+          },
         ],
         emptyMessage:
           "The 7s schedule has not been released yet. Follow @gurfc for the announcement.",
